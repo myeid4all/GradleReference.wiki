@@ -16,6 +16,6 @@ Use below plugin to create dependency matrix. Execute via Gradle reporting - pro
 
 If required at Global project level, use
 
-   configurations.all {
+     configurations.all {
           transitive = false
-   }
+     }
