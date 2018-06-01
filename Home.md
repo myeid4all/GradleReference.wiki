@@ -1,12 +1,12 @@
 Welcome to the GradleReference wiki!
 
-
+### Dependency Tree
 Use below plugin to create dependency matrix. Execute via Gradle reporting - projectReport
 
-apply plugin: "project-report"
+    apply plugin: "project-report"
 
 
-Exclude Transitive Dependencies
+### Exclude Transitive Dependencies
 	compile('com.oracle.jdbc:ojdbc8:12.2.0.1') {
                 transitive = false //Excludes all
 		exclude group: 'com.oracle.jdbc', module: 'oraclepki' //Exclude specific dependency 
