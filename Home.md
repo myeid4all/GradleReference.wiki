@@ -14,3 +14,8 @@ Use below plugin to create dependency matrix. Execute via Gradle reporting - pro
 		exclude group: 'com.oracle.jdbc', module: 'osdt_core'
 	}
 
+If required at Global project level, use
+
+   configurations.all {
+          transitive = false
+   }
