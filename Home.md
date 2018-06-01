@@ -1,6 +1,7 @@
 Welcome to the GradleReference wiki!
 
 
-Use below plugin to create dependency matrix during build
+Use below plugin to create dependency matrix. Execute via Gradle reporting - projectReport
 
-apply plugin: "io.spring.dependency-management"
+apply plugin: "project-report"
+
